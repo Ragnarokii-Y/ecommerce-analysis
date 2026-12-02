@@ -1,0 +1,4 @@
+variant,feature_count,query_group,query_count,pair_count,e_count,e_rate,average_precision_e,precision_at_5_e,recall_at_5_e
+lexical,5,overall,4178,83239,36523,0.43877269,0.56803429,0.53853518,0.30802508
+lexical_plus_query_constraints,21,overall,4178,83239,36523,0.43877269,0.59344435,0.56203925,0.32146866
+full,28,overall,4178,83239,36523,0.43877269,0.61008927,0.57879368,0.33105167

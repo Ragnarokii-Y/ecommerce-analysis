@@ -1,0 +1,16 @@
+# Fixed dependency versions for the search-relevance project (A + B + C).
+# Consolidates B's requirements-features.txt and adds matplotlib for figures.
+# Verified on Windows + CPU. See README.md for Python version and data setup.
+
+numpy==2.5.1
+pandas==2.3.1
+pyarrow==24.0.0
+scipy==1.16.1
+scikit-learn==1.7.1
+joblib==1.5.1
+lightgbm==4.6.0
+PyYAML==6.0.2
+matplotlib==3.10.1
+tokenizers==0.23.3
+safetensors==0.8.0
+threadpoolctl==3.6.0

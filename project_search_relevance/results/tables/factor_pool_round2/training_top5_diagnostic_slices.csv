@@ -1,0 +1,13 @@
+slice_family,slice,query_count,pair_count,candidate_e_rate,bm25_top5_pair_count,bm25_top5_non_e_count,bm25_top5_non_e_rate,share_of_bm25_top5_non_e,top5_s_count,top5_c_count,top5_i_count
+ranking_agreement,both_bm25_and_semantic_top5,16389,50661,0.57083358,50661,21742,0.42916642,0.55951002,14055,2444,5243
+ranking_agreement,bm25_top5_only,15454,32889,0.47955243,32889,17117,0.52044757,0.44048998,10518,1617,4982
+ranking_agreement,semantic_top5_only,15454,32889,0.47727204,0,0,,0.00000000,0,0,0
+ranking_agreement,neither_top5,16706,219975,0.38598932,0,0,,0.00000000,0,0,0
+role_or_constraint,device_query_accessory_title,219,1636,0.30440098,494,309,0.62550607,0.00795183,91,170,48
+role_or_constraint,accessory_query_device_title,125,318,0.44968553,55,24,0.43636364,0.00061762,11,1,12
+role_or_constraint,device_version_conflict,96,391,0.27365729,70,49,0.70000000,0.00126097,28,2,19
+role_or_constraint,unit_conflict,508,3535,0.19349364,600,482,0.80333333,0.01240382,380,23,79
+role_or_constraint,negated_requirement_included,417,2297,0.19460165,674,554,0.82195846,0.01425667,367,2,185
+field_evidence,body_phrase_without_title_phrase,1507,4449,0.69229040,1449,392,0.27053140,0.01008775,154,157,81
+field_evidence,title_only_phrase,1610,3275,0.78687023,2159,416,0.19268180,0.01070537,184,169,63
+reference,all_training_pairs,16710,336414,0.43189641,83550,38859,0.46509874,1.00000000,24573,4061,10225

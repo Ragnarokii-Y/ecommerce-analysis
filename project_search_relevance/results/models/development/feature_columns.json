@@ -1,0 +1,87 @@
+{
+  "simple": [
+    "tfidf_cosine"
+  ],
+  "full": [
+    "tfidf_cosine",
+    "bm25_score",
+    "query_coverage",
+    "token_jaccard",
+    "title_len",
+    "query_len",
+    "is_single_query",
+    "has_negation",
+    "negated_term_hit_title",
+    "negated_phrase_hit_title",
+    "bm25_x_negation",
+    "query_has_number",
+    "query_number_coverage",
+    "query_has_model_token",
+    "query_model_coverage",
+    "query_has_unit_spec",
+    "query_unit_spec_coverage",
+    "query_mentions_brand",
+    "brand_missing",
+    "query_mentions_color",
+    "color_missing",
+    "title_repeat_ratio",
+    "description_missing",
+    "bullet_missing",
+    "body_missing",
+    "unsupported_title_ratio",
+    "semantic_q_title",
+    "semantic_q_body"
+  ],
+  "groups": {
+    "lexical": [
+      "tfidf_cosine",
+      "bm25_score",
+      "query_coverage",
+      "token_jaccard",
+      "title_len"
+    ],
+    "query_constraints": [
+      "query_len",
+      "is_single_query",
+      "has_negation",
+      "negated_term_hit_title",
+      "negated_phrase_hit_title",
+      "bm25_x_negation",
+      "query_has_number",
+      "query_number_coverage",
+      "query_has_model_token",
+      "query_model_coverage",
+      "query_has_unit_spec",
+      "query_unit_spec_coverage",
+      "query_mentions_brand",
+      "brand_missing",
+      "query_mentions_color",
+      "color_missing"
+    ],
+    "semantic_evidence": [
+      "title_repeat_ratio",
+      "description_missing",
+      "bullet_missing",
+      "body_missing",
+      "unsupported_title_ratio",
+      "semantic_q_title",
+      "semantic_q_body"
+    ]
+  },
+  "text_rule_version": 1,
+  "vectorizer_sha256": "52ef9ea3d5eb16ac7f81060632111753e2050d033a0735ffc7630f3b3cce4530",
+  "bm25_sha256": "76adf934ea55623ed1626fcd380d45680cd31bf4101b9d97f08ff9f14419dd22",
+  "semantic": {
+    "model_id": "minishlab/potion-base-8M",
+    "revision": "bf8b056651a2c21b8d2565580b8569da283cab23",
+    "model_dir": "results/models/semantic_encoder",
+    "sha256": {
+      "model.safetensors": "f65d0f325faadc1e121c319e2faa41170d3fa07d8c89abd48ca5358d9a223de2",
+      "tokenizer.json": "e67e803f624fb4d67dea1c730d06e1067e1b14d830e2c2202569e3ef0f70bb50"
+    },
+    "dimension": 256,
+    "max_tokens": 256,
+    "token_policy": "keep first tokens, omit added special and unknown tokens",
+    "pooling": "mean then L2 normalize"
+  }
+}

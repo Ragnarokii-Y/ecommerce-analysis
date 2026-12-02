@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "positive": "E",
+  "metrics": {
+    "sorting": "AP"
+  },
+  "lr_tfidf": {
+    "C": 0.1,
+    "validation_ap": 0.5192141576247912
+  },
+  "lr_full": {
+    "C": 10.0,
+    "validation_ap": 0.6324105391857751
+  },
+  "lightgbm_full": {
+    "num_leaves": 31,
+    "min_child_samples": 50,
+    "learning_rate": 0.05,
+    "best_iteration": 501,
+    "validation_ap": 0.6543950354300299
+  },
+  "thresholds": {
+    "bm25": {
+      "threshold": 0.0,
+      "validation_f1": 0.609926353935305,
+      "rule": "maximize E-class F1 on validation; ties prefer higher threshold"
+    },
+    "lr_tfidf": {
+      "threshold": 0.3509156127558742,
+      "validation_f1": 0.609926353935305,
+      "rule": "maximize E-class F1 on validation; ties prefer higher threshold"
+    },
+    "lr_full": {
+      "threshold": 0.3152563842339659,
+      "validation_f1": 0.6346797950042371,
+      "rule": "maximize E-class F1 on validation; ties prefer higher threshold"
+    },
+    "lightgbm_full": {
+      "threshold": 0.32453207391143574,
+      "validation_f1": 0.6394799805204429,
+      "rule": "maximize E-class F1 on validation; ties prefer higher threshold"
+    }
+  }
+}

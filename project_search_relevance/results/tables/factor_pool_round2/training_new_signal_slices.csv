@@ -1,0 +1,9 @@
+slice_family,slice,query_count,pair_count,candidate_e_rate,bm25_top5_pair_count,bm25_top5_non_e_count,bm25_top5_non_e_rate,share_of_bm25_top5_non_e,top5_s_count,top5_c_count,top5_i_count
+product_roles,bare_query_title_only_reference_match,2062,5551,0.34462259,1435,909,0.63344948,0.02339226,234,471,204
+product_roles,bare_query_title_main_match,5822,22138,0.44651730,6415,3201,0.49898675,0.08237474,1745,711,745
+catalog_affinity,partial_exact_overlap_catalog_support,5129,55022,0.44282287,7493,3581,0.47791272,0.09215368,2409,274,898
+catalog_affinity,partial_exact_overlap_no_catalog_support,4847,38051,0.41475914,10591,5742,0.54215844,0.14776500,3908,388,1446
+peer_consensus,both_anchor_similarities_at_least_0_20,13846,155444,0.50394998,53465,22777,0.42601702,0.58614478,15839,2691,4247
+peer_consensus,only_one_anchor_similarity_at_least_0_20,10218,42110,0.47019710,10367,4988,0.48114209,0.12836151,3111,517,1360
+peer_consensus,neither_anchor_similarity_at_least_0_20,14964,138860,0.33962264,19718,11094,0.56263313,0.28549371,5623,853,4618
+reference,all_training_pairs,16710,336414,0.43189641,83550,38859,0.46509874,1.00000000,24573,4061,10225

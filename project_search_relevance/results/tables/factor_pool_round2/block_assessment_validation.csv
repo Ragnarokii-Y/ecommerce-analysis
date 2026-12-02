@@ -1,0 +1,13 @@
+model,variant,feature_count,query_group,query_count,query_without_e_count,pair_count,e_count,e_prevalence,average_precision_e,precision_at_5_e,ndcg_at_5_e
+logistic_regression,baseline_56,56,overall,4178,0,83239,36523,0.43877269,0.63240772,0.59535663,0.67755946
+logistic_regression,plus_product_roles,65,overall,4178,0,83239,36523,0.43877269,0.63453406,0.59435136,0.67703065
+logistic_regression,plus_catalog_affinity,63,overall,4178,0,83239,36523,0.43877269,0.63149294,0.59334610,0.67627400
+logistic_regression,plus_peer_consensus,62,overall,4178,0,83239,36523,0.43877269,0.64032665,0.59770225,0.67766066
+logistic_regression,pair_features,72,overall,4178,0,83239,36523,0.43877269,0.63362440,0.59329823,0.67725797
+logistic_regression,all_factors,78,overall,4178,0,83239,36523,0.43877269,0.64172703,0.59693633,0.67697740
+lightgbm,baseline_56,56,overall,4178,0,83239,36523,0.43877269,0.65308316,0.59980852,0.68382220
+lightgbm,plus_product_roles,65,overall,4178,0,83239,36523,0.43877269,0.65436607,0.59880326,0.68279162
+lightgbm,plus_catalog_affinity,63,overall,4178,0,83239,36523,0.43877269,0.65438309,0.59995213,0.68446005
+lightgbm,plus_peer_consensus,62,overall,4178,0,83239,36523,0.43877269,0.66585508,0.60392532,0.68512417
+lightgbm,pair_features,72,overall,4178,0,83239,36523,0.43877269,0.65597977,0.59942556,0.68393999
+lightgbm,all_factors,78,overall,4178,0,83239,36523,0.43877269,0.66753440,0.60540929,0.68626495

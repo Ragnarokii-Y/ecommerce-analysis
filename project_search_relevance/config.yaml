@@ -1,0 +1,55 @@
+data:
+  examples: data/raw/esci/shopping_queries_dataset_examples.parquet
+  products: data/raw/esci/shopping_queries_dataset_products.parquet
+  clean_pairs: data/processed/pairs_clean.parquet
+  quality_report: results/tables/data_quality.csv
+  split_manifest: data/processed/split_manifest.csv
+  sample_train: data/processed/sample_train.parquet
+  sample_validation: data/processed/sample_validation.parquet
+  pairs_train: data/processed/pairs_train.parquet
+  pairs_validation: data/processed/pairs_validation.parquet
+  pairs_test: data/processed/pairs_test.parquet
+  summary_report: results/tables/data_summary.csv
+  product_locale: us
+  small_version: 1
+
+split:
+  seed: 42
+  validation_query_fraction: 0.20
+  train_sample_queries: 500
+  validation_sample_queries: 100
+
+models:
+  seed: 42
+  positive: E
+  sorting_metric: average_precision
+  threshold_rule: maximize E-class F1 on validation; ties prefer higher threshold
+  lr:
+    C_grid: [0.1, 1.0, 10.0]
+    max_iter: 2000
+    imputer: median
+  lightgbm:
+    learning_rate: 0.05
+    n_estimators: 1000
+    early_stopping_rounds: 50
+    early_stopping_metric: auc
+    num_leaves_grid: [15, 31]
+    min_child_samples_grid: [20, 50]
+
+evaluate:
+  positive: E
+  pr_recall_grid_points: 201
+  error_sample_size: 5
+
+home_depot:
+  raw_dir: ../home-depot-product-search-relevance
+  processed_dir: data/processed/home_depot
+  tables_dir: results/tables/home_depot
+  pairs_encoding: latin-1
+  metadata_encoding: utf-8
+  positive_relevance: 3.0
+  seed: 42
+  validation_query_fraction: 0.15
+  test_query_fraction: 0.15
+  train_sample_queries: 500
+  validation_sample_queries: 100

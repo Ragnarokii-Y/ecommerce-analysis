@@ -1,0 +1,13 @@
+model,variant,reference,metric,delta,ci95_low,ci95_high,query_count,resamples
+logistic_regression,pair_features,baseline_28,precision_at_5_e,0.01656295,0.01167784,0.02139899,4178,1000
+logistic_regression,pair_features,baseline_28,ndcg_at_5_e,0.02117782,0.01541181,0.02701993,4178,1000
+logistic_regression,all_factors,baseline_28,precision_at_5_e,0.01747247,0.01230254,0.02226065,4178,1000
+logistic_regression,all_factors,baseline_28,ndcg_at_5_e,0.02299794,0.01766937,0.02859292,4178,1000
+logistic_regression,all_factors,pair_features,precision_at_5_e,0.00090953,-0.00148396,0.00368717,4178,1000
+logistic_regression,all_factors,pair_features,ndcg_at_5_e,0.00182013,-0.00091104,0.00460664,4178,1000
+lightgbm,pair_features,baseline_28,precision_at_5_e,0.01943514,0.01450335,0.02446266,4178,1000
+lightgbm,pair_features,baseline_28,ndcg_at_5_e,0.02459362,0.01872797,0.03065460,4178,1000
+lightgbm,all_factors,baseline_28,precision_at_5_e,0.01977022,0.01483964,0.02456079,4178,1000
+lightgbm,all_factors,baseline_28,ndcg_at_5_e,0.02475372,0.01886568,0.03071013,4178,1000
+lightgbm,all_factors,pair_features,precision_at_5_e,0.00033509,-0.00335089,0.00388104,4178,1000
+lightgbm,all_factors,pair_features,ndcg_at_5_e,0.00016010,-0.00404377,0.00462375,4178,1000

@@ -1,0 +1,169 @@
+{
+  "label": {
+    "column": "y_true",
+    "positive": "E",
+    "negative": [
+      "S",
+      "C",
+      "I"
+    ]
+  },
+  "join_key": "example_id",
+  "simple": [
+    "tfidf_cosine"
+  ],
+  "full": [
+    "tfidf_cosine",
+    "bm25_score",
+    "query_coverage",
+    "token_jaccard",
+    "title_len",
+    "query_len",
+    "is_single_query",
+    "has_negation",
+    "negated_term_hit_title",
+    "negated_phrase_hit_title",
+    "bm25_x_negation",
+    "query_has_number",
+    "query_number_coverage",
+    "query_has_model_token",
+    "query_model_coverage",
+    "query_has_unit_spec",
+    "query_unit_spec_coverage",
+    "query_mentions_brand",
+    "brand_missing",
+    "query_mentions_color",
+    "color_missing",
+    "title_repeat_ratio",
+    "description_missing",
+    "bullet_missing",
+    "body_missing",
+    "unsupported_title_ratio",
+    "semantic_q_title",
+    "semantic_q_body",
+    "title_idf_query_coverage",
+    "title_token_precision",
+    "title_query_bigram_coverage",
+    "title_query_ordered_pair_coverage",
+    "title_query_phrase_hit",
+    "title_prefix5_query_coverage",
+    "title_query_char3_coverage",
+    "title_query_exact",
+    "unit_conflict_rate",
+    "unit_no_comparable_rate",
+    "device_version_match",
+    "device_version_conflict",
+    "device_intent_accessory_title",
+    "accessory_intent_device_title",
+    "accessory_type_match",
+    "title_explicitly_excludes_query_term",
+    "title_explicitly_includes_query_exclusion",
+    "pack_quantity_match",
+    "pack_quantity_conflict",
+    "query_body_coverage",
+    "body_idf_coverage",
+    "body_only_idf_coverage",
+    "body_exact_query_phrase",
+    "body_unit_spec_coverage",
+    "body_only_number_coverage",
+    "semantic_body_minus_title",
+    "brand_query_title_agreement",
+    "color_query_title_agreement"
+  ],
+  "groups": {
+    "original_features": [
+      "tfidf_cosine",
+      "bm25_score",
+      "query_coverage",
+      "token_jaccard",
+      "title_len",
+      "query_len",
+      "is_single_query",
+      "has_negation",
+      "negated_term_hit_title",
+      "negated_phrase_hit_title",
+      "bm25_x_negation",
+      "query_has_number",
+      "query_number_coverage",
+      "query_has_model_token",
+      "query_model_coverage",
+      "query_has_unit_spec",
+      "query_unit_spec_coverage",
+      "query_mentions_brand",
+      "brand_missing",
+      "query_mentions_color",
+      "color_missing",
+      "title_repeat_ratio",
+      "description_missing",
+      "bullet_missing",
+      "body_missing",
+      "unsupported_title_ratio",
+      "semantic_q_title",
+      "semantic_q_body"
+    ],
+    "title_alignment": [
+      "title_idf_query_coverage",
+      "title_token_precision",
+      "title_query_bigram_coverage",
+      "title_query_ordered_pair_coverage",
+      "title_query_phrase_hit",
+      "title_prefix5_query_coverage",
+      "title_query_char3_coverage",
+      "title_query_exact"
+    ],
+    "constraint_evidence": [
+      "unit_conflict_rate",
+      "unit_no_comparable_rate",
+      "device_version_match",
+      "device_version_conflict",
+      "device_intent_accessory_title",
+      "accessory_intent_device_title",
+      "accessory_type_match",
+      "title_explicitly_excludes_query_term",
+      "title_explicitly_includes_query_exclusion",
+      "pack_quantity_match",
+      "pack_quantity_conflict"
+    ],
+    "field_evidence": [
+      "query_body_coverage",
+      "body_idf_coverage",
+      "body_only_idf_coverage",
+      "body_exact_query_phrase",
+      "body_unit_spec_coverage",
+      "body_only_number_coverage",
+      "semantic_body_minus_title",
+      "brand_query_title_agreement",
+      "color_query_title_agreement"
+    ]
+  },
+  "nullable_only_if_body_missing": [
+    "unsupported_title_ratio",
+    "semantic_q_body",
+    "query_body_coverage",
+    "body_idf_coverage",
+    "body_only_idf_coverage",
+    "body_exact_query_phrase",
+    "body_unit_spec_coverage",
+    "body_only_number_coverage",
+    "semantic_body_minus_title"
+  ],
+  "requires_full_candidate_group": false,
+  "files": {
+    "train": {
+      "features": "data/processed/handoff_56/features_train.parquet",
+      "labels": "data/processed/handoff_56/labels_train.parquet"
+    },
+    "validation": {
+      "features": "data/processed/handoff_56/features_validation.parquet",
+      "labels": "data/processed/handoff_56/labels_validation.parquet"
+    },
+    "test": {
+      "features": "data/processed/handoff_56/features_test.parquet",
+      "labels": "data/processed/handoff_56/labels_test.parquet"
+    }
+  },
+  "source_contracts_sha256": {
+    "feature_columns.json": "8ad1826e393947fc3d0aec10d81235f35bd51a06ef73c3803fb5bf9b8ce5659a",
+    "factor_pool_columns.json": "df135a56572e9f41f20226e695241c8ec869fae7b77f8fc8a3ad6d89753ae4a2"
+  }
+}

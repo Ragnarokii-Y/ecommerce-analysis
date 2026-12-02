@@ -1,0 +1,9 @@
+split,model_name,tp,fp,fn,tn
+validation,bm25,36523,46716,0,0
+validation,lr_tfidf,36523,46716,0,0
+validation,lr_full,31456,31145,5067,15571
+validation,lightgbm_full,30202,27733,6321,18983
+test,bm25,79708,101993,0,0
+test,lr_tfidf,79708,101993,0,0
+test,lr_full,68653,67786,11055,34207
+test,lightgbm_full,66336,60648,13372,41345

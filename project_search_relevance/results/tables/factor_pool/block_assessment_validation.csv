@@ -1,0 +1,15 @@
+model,variant,feature_count,query_group,query_count,query_without_e_count,pair_count,e_count,e_prevalence,average_precision_e,precision_at_5_e,ndcg_at_5_e
+logistic_regression,baseline_28,28,overall,4178,0,83239,36523,0.43877269,0.61008927,0.57879368,0.65638164
+logistic_regression,plus_title_alignment,36,overall,4178,0,83239,36523,0.43877269,0.62602688,0.58726663,0.66843536
+logistic_regression,plus_constraint_evidence,39,overall,4178,0,83239,36523,0.43877269,0.61177023,0.57970321,0.65718073
+logistic_regression,plus_field_evidence,37,overall,4178,0,83239,36523,0.43877269,0.61744479,0.58654859,0.66599805
+logistic_regression,plus_candidate_context,35,overall,4178,0,83239,36523,0.43877269,0.61534833,0.57955960,0.65763064
+logistic_regression,pair_features,56,overall,4178,0,83239,36523,0.43877269,0.63240772,0.59535663,0.67755946
+logistic_regression,all_factors,63,overall,4178,0,83239,36523,0.43877269,0.63677501,0.59626616,0.67937959
+lightgbm,baseline_28,28,overall,4178,0,83239,36523,0.43877269,0.62759077,0.58037338,0.65922858
+lightgbm,plus_title_alignment,36,overall,4178,0,83239,36523,0.43877269,0.64556819,0.59339397,0.67458694
+lightgbm,plus_constraint_evidence,39,overall,4178,0,83239,36523,0.43877269,0.62980997,0.58094782,0.66083621
+lightgbm,plus_field_evidence,37,overall,4178,0,83239,36523,0.43877269,0.63615318,0.58755385,0.66743376
+lightgbm,plus_candidate_context,35,overall,4178,0,83239,36523,0.43877269,0.63735431,0.58300622,0.66184189
+lightgbm,pair_features,56,overall,4178,0,83239,36523,0.43877269,0.65308316,0.59980852,0.68382220
+lightgbm,all_factors,63,overall,4178,0,83239,36523,0.43877269,0.66132938,0.60014361,0.68398230

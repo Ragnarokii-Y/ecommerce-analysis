@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Large raw data — download with the commands in data/README.md (do not commit).
+data/raw/
+
+# Regenerable processed / intermediate data — build_data.py and features.py rebuild them.
+data/processed/
+
+# Regenerable large model weights — see docs/features.md for the `hf download` command.
+results/models/semantic_encoder/model.safetensors
+
+# Intermediate caches
+results/models/*.npz
