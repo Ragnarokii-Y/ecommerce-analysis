@@ -1,0 +1,90 @@
+{
+  "label": {
+    "column": "y_true",
+    "positive": "relevance>=3.0"
+  },
+  "join_key": "example_id",
+  "simple": [
+    "tfidf_cosine"
+  ],
+  "full": [
+    "tfidf_cosine",
+    "bm25_score",
+    "query_coverage",
+    "token_jaccard",
+    "title_len",
+    "query_len",
+    "is_single_query",
+    "has_negation",
+    "negated_term_hit_title",
+    "negated_phrase_hit_title",
+    "bm25_x_negation",
+    "query_has_number",
+    "query_number_coverage",
+    "query_has_model_token",
+    "query_model_coverage",
+    "query_has_unit_spec",
+    "query_unit_spec_coverage",
+    "query_mentions_brand",
+    "brand_missing",
+    "query_mentions_color",
+    "color_missing",
+    "title_repeat_ratio",
+    "description_missing",
+    "bullet_missing",
+    "body_missing",
+    "unsupported_title_ratio",
+    "semantic_q_title",
+    "semantic_q_body"
+  ],
+  "groups": {
+    "lexical": [
+      "tfidf_cosine",
+      "bm25_score",
+      "query_coverage",
+      "token_jaccard",
+      "title_len"
+    ],
+    "query_constraints": [
+      "query_len",
+      "is_single_query",
+      "has_negation",
+      "negated_term_hit_title",
+      "negated_phrase_hit_title",
+      "bm25_x_negation",
+      "query_has_number",
+      "query_number_coverage",
+      "query_has_model_token",
+      "query_model_coverage",
+      "query_has_unit_spec",
+      "query_unit_spec_coverage",
+      "query_mentions_brand",
+      "brand_missing",
+      "query_mentions_color",
+      "color_missing"
+    ],
+    "semantic_evidence": [
+      "title_repeat_ratio",
+      "description_missing",
+      "bullet_missing",
+      "body_missing",
+      "unsupported_title_ratio",
+      "semantic_q_title",
+      "semantic_q_body"
+    ]
+  },
+  "files": {
+    "train": {
+      "features": "data/processed/home_depot/features_train.parquet",
+      "labels": "data/processed/home_depot/pairs_train.parquet"
+    },
+    "validation": {
+      "features": "data/processed/home_depot/features_validation.parquet",
+      "labels": "data/processed/home_depot/pairs_validation.parquet"
+    },
+    "test": {
+      "features": "data/processed/home_depot/features_test.parquet",
+      "labels": "data/processed/home_depot/pairs_test.parquet"
+    }
+  }
+}

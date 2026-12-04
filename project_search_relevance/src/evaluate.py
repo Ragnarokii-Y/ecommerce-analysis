@@ -111,7 +111,7 @@ def evaluate_split(results_root, split, thresholds, output_comparison):
     return comparison, confusion, pr_records
 
 
-def build_error_cases(project, results_root, tables):
+def build_error_cases(project, results_root, tables, pairs_test_path):
     """Collect representative error cases from the test split with query/title text."""
     bm25 = tables["bm25"]
     example_id = bm25["example_id"].to_numpy()
@@ -140,7 +140,7 @@ def build_error_cases(project, results_root, tables):
     flags["m3_false_negative"] = (preds["lightgbm_full"] == 0) & (y_true == 1)
 
     text = pq.read_table(
-        project / "data/processed/pairs_test.parquet",
+        pairs_test_path,
         columns=["example_id", "query", "product_title"],
     ).to_pandas()
 
@@ -181,11 +181,14 @@ def main():
     parser.add_argument("--config", default="config.yaml")
     parser.add_argument("--results-root", default=None,
                         help="Optional override for the results/ directory (defaults to project/results).")
+    parser.add_argument("--pairs-test", default=None,
+                        help="Path to the test pairs parquet for error-case text (defaults to ESCI pairs_test).")
     args = parser.parse_args()
 
     project, _ = read_configuration(args.config)
     results_root = (Path(args.results_root).resolve() if args.results_root
                     else project / "results")
+    pairs_test = Path(args.pairs_test) if args.pairs_test else project / "data/processed/pairs_test.parquet"
     thresholds = json.loads(
         (results_root / "models/thresholds.json").read_text(encoding="utf-8"),
     )
@@ -209,7 +212,7 @@ def main():
     )
 
     test_tables = load_predictions(results_root, "test")
-    build_error_cases(project, results_root, test_tables)
+    build_error_cases(project, results_root, test_tables, pairs_test)
 
     print("Validation comparison:", flush=True)
     for row in validation_comparison:

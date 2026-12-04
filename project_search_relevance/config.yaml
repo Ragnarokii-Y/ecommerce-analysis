@@ -19,6 +19,19 @@ split:
   train_sample_queries: 500
   validation_sample_queries: 100
 
+features:
+  batch_rows: 12000
+  tfidf:
+    min_df: 2
+    max_features: 50000
+  bm25:
+    k1: 1.5
+    b: 0.75
+  semantic:
+    model_dir: results/models/semantic_encoder
+    max_tokens: 256
+    batch_size: 1024
+
 models:
   seed: 42
   positive: E

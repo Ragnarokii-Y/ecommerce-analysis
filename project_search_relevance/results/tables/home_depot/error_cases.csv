@@ -1,0 +1,31 @@
+error_category,example_id,query_id,esci_label,y_true,query,product_title,bm25_match_score,lr_tfidf_match_score,lr_full_match_score,lightgbm_match_score,bm25_y_pred,lr_tfidf_y_pred,lr_full_y_pred,lightgbm_y_pred
+bm25_top10_nonE,48,5569,None,0,hampton bay chestnut pull up shade,Hampton Bay Caramel Simple Weave Bamboo Rollup Shade - 96 in. W x 72 in. L,0.0,0.251014,0.118835,0.12862,0,1,0,0
+bm25_top10_nonE,90,1226,None,0,4*8 beadboard paneling,House of Fara 8 Linear ft. MDF Overlapping Wainscot Interior Paneling Kit,0.9,0.2509,0.053745,0.042694,1,1,0,0
+bm25_top10_nonE,101,7026,None,0,MDF 4x8,House of Fara 8 Linear ft. MDF Overlapping Wainscot Interior Paneling Kit,1.0,0.259078,0.127658,0.144703,1,1,0,0
+bm25_top10_nonE,106,11101,None,0,wainscot plank paneling,House of Fara 8 Linear ft. MDF Overlapping Wainscot Interior Paneling Kit,1.0,0.285123,0.316451,0.225334,1,1,1,0
+bm25_top10_nonE,164,1593,None,0,8 4616809045 9,9.1 in. x 5.8 in. White Designer Shelf Bracket,0.1875,0.165876,0.016421,0.046093,1,0,0,0
+m1_wrong_m2_right,48,5569,None,0,hampton bay chestnut pull up shade,Hampton Bay Caramel Simple Weave Bamboo Rollup Shade - 96 in. W x 72 in. L,0.0,0.251014,0.118835,0.12862,0,1,0,0
+m1_wrong_m2_right,90,1226,None,0,4*8 beadboard paneling,House of Fara 8 Linear ft. MDF Overlapping Wainscot Interior Paneling Kit,0.9,0.2509,0.053745,0.042694,1,1,0,0
+m1_wrong_m2_right,101,7026,None,0,MDF 4x8,House of Fara 8 Linear ft. MDF Overlapping Wainscot Interior Paneling Kit,1.0,0.259078,0.127658,0.144703,1,1,0,0
+m1_wrong_m2_right,205,9442,None,0,shelf track,Rubbermaid 12 in. D Single Track Bracket,0.727273,0.243372,0.240731,0.286966,1,1,0,0
+m1_wrong_m2_right,341,1480,None,0,6 kraft faced insulation,Owens Corning R-19 Kraft Faced Insulation Batts 15 in. x 93 in.,1.0,0.401039,0.058542,0.084033,1,1,0,0
+m2_wrong_m3_right,35,2665,None,1,briggs and stratton lawn mower,Toro Personal Pace Recycler 22 in. Variable Speed Self-Propelled Gas Lawn Mower with Briggs &amp; Stratton Engine,0.5,0.295671,0.263728,0.319835,1,1,0,1
+m2_wrong_m3_right,106,11101,None,0,wainscot plank paneling,House of Fara 8 Linear ft. MDF Overlapping Wainscot Interior Paneling Kit,1.0,0.285123,0.316451,0.225334,1,1,1,0
+m2_wrong_m3_right,162,3123,None,1,chalk paint,DecoArt Americana Decor 16-oz. Whisper Chalky Finish,0.375,0.165876,0.268459,0.351633,1,0,0,1
+m2_wrong_m3_right,760,6816,None,1,lumber 2x4,2 in. x 4 in. x 104-5/8 in. Kiln-Dried Whitewood Stud,0.375,0.165876,0.214661,0.333587,1,0,0,1
+m2_wrong_m3_right,857,11073,None,1,vinyl tile peel and stick,Armstrong 12 in. x 12 in. Peel and Stick Slate Sand &amp; Sky Vinyl Tile (45 sq. ft. / case),0.727273,0.414125,0.255531,0.510865,1,1,0,1
+m3_wrong_m2_right,837,10004,None,1,stainless steel gas stove,Frigidaire 4.2 cu. ft. Gas Range in Stainless Steel,1.0,0.231787,0.34161,0.226431,1,1,1,0
+m3_wrong_m2_right,1994,7111,None,0,metal sheet,MD Building Products 36 in. x 36 in. Union Jack Aluminum in Silver,0.033333,0.165876,0.218702,0.340404,0,0,0,1
+m3_wrong_m2_right,2137,8347,None,0,post blocks,12 in. x 7 in. Pewter Concrete Wall Block,0.5,0.165876,0.267512,0.354522,1,0,0,1
+m3_wrong_m2_right,2516,476,None,0,18-ga brad,RIDGID HYPERDRIVE 18-Volt 18-Gauge 2-1/8 in. Brushless Brad Nailer,0.0,0.276017,0.222798,0.30148,0,1,0,1
+m3_wrong_m2_right,2768,11718,None,1,world imports lighting,World Imports Hastings Collection 4-Light Rust Hanging Pendant,0.666667,0.460846,0.318938,0.255668,1,1,1,0
+m3_false_positive,275,7111,None,0,metal sheet,Crown Bolt 24 in. x 1/2 in. x 12 in. Plain Metal Expanded Sheet,0.733333,0.244251,0.380765,0.3759,1,1,1,1
+m3_false_positive,418,10554,None,0,toilet bowl,Glacier Bay 2-piece High Efficiency Dual Flush Complete Elongated Toilet in White,0.3,0.197889,0.38513,0.415548,1,0,1,1
+m3_false_positive,445,5719,None,0,heater gas,"Rheem Performance Plus 50 Gal. Tall 9 Year 40,000 BTU High Efficiency Natural Gas Water Heater",0.083333,0.237188,0.397058,0.354087,1,1,1,1
+m3_false_positive,671,4674,None,0,fiberglass repir kit,Prime-Line Fiberglass Screening Kit with Rolling Tool,1.0,0.307748,0.377221,0.347486,1,1,1,1
+m3_false_positive,893,1337,None,0,4x4 deck post,4 in. x 4 in. x 4-1/2 ft. Pressure-Treated Pine Double V-Grooved Deck Post,0.8,0.300456,0.344035,0.31637,1,1,1,1
+m3_false_negative,179,6300,None,1,kitchen wire shelf tiered,HDX 48 in. W x 72 in. H x 18 in. D Decorative Wire Chrome Finish Commercial Shelving Unit,0.333333,0.184835,0.117892,0.085999,1,0,0,0
+m3_false_negative,186,9447,None,1,Shelves Metal,HDX 48 in. W x 72 in. H x 18 in. D Decorative Wire Chrome Finish Commercial Shelving Unit,0.272727,0.165876,0.20694,0.281003,1,0,0,0
+m3_false_negative,193,10180,None,1,storage shelve,HDX 48 in. W x 72 in. H x 18 in. D Decorative Wire Chrome Finish Commercial Shelving Unit,0.5,0.165876,0.127049,0.167717,1,0,0,0
+m3_false_negative,485,1344,None,1,4x6,Kaleen Soho Thames Beige 4 ft. x 6 ft. Area Rug,0.5,0.165876,0.105014,0.097466,1,0,0,0
+m3_false_negative,745,1966,None,1,ant killer,Terro Outdoor Liquid Ant Stake,0.666667,0.26843,0.224917,0.269557,1,1,0,0

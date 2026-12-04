@@ -390,7 +390,11 @@ def build_split(source, output, project, settings, vectorizer, statistics, full)
         pending.replace(output)
     finally:
         pending.unlink(missing_ok=True)
-    print(f"{output.relative_to(project)}: {offset:,} rows.", flush=True)
+    try:
+        label = output.relative_to(project)
+    except ValueError:
+        label = output
+    print(f"{label}: {offset:,} rows.", flush=True)
 
 
 def execute(config_path, mode, stage):

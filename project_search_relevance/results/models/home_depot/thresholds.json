@@ -1,0 +1,22 @@
+{
+  "bm25": {
+    "threshold": 0.07692307692307693,
+    "validation_f1": 0.41325626204238913,
+    "rule": "maximize E-class F1 on validation; ties prefer higher threshold"
+  },
+  "lr_tfidf": {
+    "threshold": 0.20467562490778587,
+    "validation_f1": 0.4324979036616044,
+    "rule": "maximize E-class F1 on validation; ties prefer higher threshold"
+  },
+  "lr_full": {
+    "threshold": 0.2718548462327195,
+    "validation_f1": 0.5405334728033473,
+    "rule": "maximize E-class F1 on validation; ties prefer higher threshold"
+  },
+  "lightgbm_full": {
+    "threshold": 0.29032609773734275,
+    "validation_f1": 0.5424107142857143,
+    "rule": "maximize E-class F1 on validation; ties prefer higher threshold"
+  }
+}

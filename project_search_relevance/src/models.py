@@ -92,9 +92,8 @@ def write_json(value, destination):
     atomic_replace(destination, emit)
 
 
-def load_spec(results_root):
-    spec_file = results_root / "models/feature_columns_56.json"
-    return json.loads(spec_file.read_text(encoding="utf-8"))
+def load_spec(spec_path):
+    return json.loads(Path(spec_path).read_text(encoding="utf-8"))
 
 
 def load_split(project, spec, split, columns):
@@ -283,12 +282,15 @@ def main():
     parser.add_argument("--config", default="config.yaml")
     parser.add_argument("--results-root", default=None,
                         help="Optional override for the results/ directory (defaults to project/results).")
+    parser.add_argument("--spec", default=None,
+                        help="Path to the feature_columns JSON (defaults to ESCI feature_columns_56.json).")
     args = parser.parse_args()
 
     project, config = read_configuration(args.config)
     results_root = (Path(args.results_root).resolve() if args.results_root
                     else project / "results")
-    spec = load_spec(results_root)
+    spec_path = Path(args.spec) if args.spec else results_root / "models/feature_columns_56.json"
+    spec = load_spec(spec_path)
     simple_columns = spec["simple"]
     full_columns = spec["full"]
     models_dir = results_root / "models"
