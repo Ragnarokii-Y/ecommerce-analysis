@@ -1,0 +1,7 @@
+split,part,n,E,S,C,I
+validation,both,13202,2801,5092,547,4762
+validation,only_M2,3446,1075,1213,181,977
+validation,only_M3,3446,890,1579,131,846
+test,both,28841,6010,11356,1113,10362
+test,only_M2,7500,2407,2789,288,2016
+test,only_M3,7500,1812,3454,385,1849

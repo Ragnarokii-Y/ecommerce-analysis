@@ -14,3 +14,8 @@ results/models/semantic_encoder/model.safetensors
 
 # Intermediate caches
 results/models/*.npz
+
+# Generated report assets and Home Depot staging area
+_hd_out/
+results/tex_tables/
+results/figures/
